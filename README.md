@@ -1,3 +1,14 @@
+
+# DEPRECATED 
+Visit Open Source Commons for latest version
+https://github.com/SFDO-Community-Sprints/uk-housing-email2record
+
+
+# DEPRECATED 
+Visit Open Source Commons for latest version
+https://github.com/SFDO-Community-Sprints/uk-housing-email2record
+
+
 # Email to Record — Salesforce Open Source Template
 
 Converts inbound emails into structured `aha_E2R_Record__c` records, enriched by an LLM Prompt Template. A minimal, generic starting point — extend it for any use case.
