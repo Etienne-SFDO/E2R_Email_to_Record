@@ -1,10 +1,10 @@
 
-# DEPRECATED 
+# MOVED 
 Visit Open Source Commons for latest version
 https://github.com/SFDO-Community-Sprints/uk-housing-email2record
 
 
-# DEPRECATED 
+# MOVED 
 Visit Open Source Commons for latest version
 https://github.com/SFDO-Community-Sprints/uk-housing-email2record
 
